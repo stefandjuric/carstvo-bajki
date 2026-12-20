@@ -51,14 +51,14 @@ footer a { margin-right: 14px; }
 <a href="https://www.youtube.com/@CarstvoBajki">YouTube</a>, <a href="https://www.facebook.com/1483193454879210">Facebook</a> and
 <a href="https://www.instagram.com/carstvobajki.sr/">Instagram</a>. It is run by Stefan Đurić (“we”, “us”).</p>
 <p>AI Fairy Tale Studio is our private production and publishing tool. It runs on our own computer, is not offered to
-the public and has no user registration. The only person who signs in to it with Facebook, Instagram or
-Google is its operator, to publish our own videos to our own accounts.</p>
+the public and has no user registration. The only person who signs in to it with Facebook, Instagram, Google
+or TikTok is its operator, to publish our own videos to our own accounts.</p>
 <p>Contact: <a href="mailto:carstvobajki.sr@gmail.com">carstvobajki.sr@gmail.com</a></p>
 
 <h2 id="scope">2. What this policy covers</h2>
-<p>This website, AI Fairy Tale Studio and its connection to Meta (Facebook, Instagram) and Google (YouTube) through
-their official APIs. Watching our videos on YouTube, Facebook or Instagram is governed by those platforms’
-own privacy policies.</p>
+<p>This website, AI Fairy Tale Studio and its connection to Meta (Facebook, Instagram), Google (YouTube) and TikTok
+through their official APIs. Watching our videos on YouTube, Facebook, Instagram or TikTok is governed by those
+platforms’ own privacy policies.</p>
 
 <h2 id="meta">3. Data received from Meta (Facebook and Instagram)</h2>
 <p>When the operator connects their own Facebook account, AI Fairy Tale Studio receives through the Meta Graph API:</p>
@@ -97,23 +97,43 @@ When the operator connects their own Google account, it receives:</p>
 <p>AI Fairy Tale Studio does not read comments and does not collect data about individual viewers. See the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 
-<h2 id="production">5. Content production services</h2>
+<h2 id="tiktok">5. Data received from and sent to TikTok</h2>
+<p>AI Fairy Tale Studio uses TikTok Login Kit and the TikTok Content Posting API. The connection currently runs in
+TikTok’s developer Sandbox and is used only with our own account @carstvobajki. When the operator connects
+that account, AI Fairy Tale Studio receives:</p>
+<ul>
+  <li>an access token and a refresh token for that account, with their expiry times, and the list of
+  granted permissions;</li>
+  <li>basic profile information: the account’s TikTok open ID, display name and profile picture address, so
+  the operator can confirm that the right account is connected;</li>
+  <li>the processing status of each video we upload (an upload ID, a status and, if TikTok reports one, the
+  reason for a failure).</li>
+</ul>
+<p>Permissions requested: <code>user.info.basic</code>, <code>video.upload</code>.</p>
+<p>AI Fairy Tale Studio sends to TikTok only a video file that the operator has approved, uploaded as a draft to the
+inbox of our own TikTok account. It sends no caption and posts nothing: the operator finishes, labels and
+publishes the draft in the TikTok app. AI Fairy Tale Studio does not read videos, comments, messages, followers or
+statistics, and receives no data about any other TikTok user. See the
+<a href="https://www.tiktok.com/legal/page/row/privacy-policy/en">TikTok Privacy Policy</a>.</p>
+
+<h2 id="production">6. Content production services</h2>
 <p>Our stories, illustration prompts and narration texts are processed with AI tools from OpenAI and
 ElevenLabs. These texts are our own creative content and contain no personal data.</p>
 
-<h2 id="children">6. Children and viewers</h2>
+<h2 id="children">7. Children and viewers</h2>
 <p>Our content is made for children, and our YouTube videos are marked as made for kids. Neither
 AI Fairy Tale Studio nor this website collects personal data from children or from any other viewer. Views, likes
-and comments on the platforms are processed by YouTube and Meta under their own policies; we see only the
-aggregated statistics described above.</p>
+and comments on the platforms are processed by YouTube, Meta and TikTok under their own policies; we see only
+the aggregated statistics described above.</p>
 
-<h2 id="website">7. This website</h2>
+<h2 id="website">8. This website</h2>
 <p>This website consists of static pages. It uses no cookies, no analytics, no forms and no third-party
-scripts. It is hosted on GitHub Pages; GitHub may process technical data such as IP addresses in its server
+scripts. The only script is on the TikTok sign-in return page, which passes the sign-in result straight to
+AI Fairy Tale Studio on the operator’s computer and stores nothing. It is hosted on GitHub Pages; GitHub may process technical data such as IP addresses in its server
 logs (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>).</p>
 
-<h2 id="storage">8. Storage and sharing</h2>
-<p>Data received from Meta and Google is stored on the operator’s own computer, in local files readable only
+<h2 id="storage">9. Storage and sharing</h2>
+<p>Data received from Meta, Google and TikTok is stored on the operator’s own computer, in local files readable only
 by the operator’s user account. It is not uploaded to cloud storage. Access tokens are never shared or
 published.</p>
 <p>Our private project records (a private code repository) contain identifiers of our own accounts, results
@@ -121,31 +141,36 @@ of our own publications, aggregated channel statistics and research snapshots, b
 <p>We do not sell data, do not use it for advertising and do not share it with anyone. Data is only sent back
 to the platform it belongs to, for example a video and its description to our Facebook Page.</p>
 
-<h2 id="retention">9. Retention</h2>
+<h2 id="retention">10. Retention</h2>
 <ul>
   <li>Meta tokens: until the connection is removed or the token expires (Meta long-lived user tokens last
   about 60 days).</li>
   <li>Google tokens: until access is revoked.</li>
+  <li>TikTok tokens and the connected account’s ID, display name and picture address: until the operator
+  disconnects TikTok in AI Fairy Tale Studio (which revokes access and deletes the tokens) or the refresh token
+  expires. Upload status records stay in the operator’s local files.</li>
   <li>Working cache about other public YouTube channels: 30 days.</li>
-  <li>After a deletion request, all stored Meta data is deleted within 30 days
+  <li>After a deletion request, all stored Meta and TikTok data is deleted within 30 days
   (<a href="../../en/data-deletion/">data deletion instructions</a>).</li>
 </ul>
 
-<h2 id="rights">10. Legal basis and your rights</h2>
+<h2 id="rights">11. Legal basis and your rights</h2>
 <p>The data concerns the operator’s own accounts. It is processed on the basis of the consent given when the
 account is connected and our legitimate interest in running our channel. You may request access to,
 correction or deletion of your data, or withdraw consent, by contacting <a href="mailto:carstvobajki.sr@gmail.com">carstvobajki.sr@gmail.com</a>. You may also lodge a
 complaint with your data protection authority.</p>
 
-<h2 id="revoke">11. Removing access</h2>
+<h2 id="revoke">12. Removing access</h2>
 <ul>
   <li>Facebook and Instagram: remove AI Fairy Tale Studio in your Facebook settings (Business integrations or Apps and
   websites). See the <a href="../../en/data-deletion/">data deletion instructions</a>.</li>
   <li>Google and YouTube: remove access on the <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</li>
+  <li>TikTok: in the TikTok app, open <em>Settings and privacy → Security and permissions → Apps and services
+  permissions</em>, select AI Fairy Tale Studio and remove it.</li>
 </ul>
 <p>Meta’s processing is described in the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
 
-<h2 id="changes">12. Changes</h2>
+<h2 id="changes">13. Changes</h2>
 <p>We will publish any change on this page and update the effective date.</p>
 </main>
 <footer><div class="wrap">

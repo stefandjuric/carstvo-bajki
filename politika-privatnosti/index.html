@@ -52,13 +52,13 @@ footer a { margin-right: 14px; }
 <a href="https://www.instagram.com/carstvobajki.sr/">Instagramu</a>. Kanal vodi Stefan Đurić („mi“).</p>
 <p>AI Fairy Tale Studio je naš privatni alat za izradu i objavljivanje sadržaja. Radi na našem računaru, nije
 dostupan javnosti i nema registraciju korisnika. Jedina osoba koja se u njega prijavljuje preko Facebook-a,
-Instagrama ili Google-a jeste njegov rukovalac, i to da bi objavio naše video-snimke na naše naloge.</p>
+Instagrama, Google-a ili TikToka jeste njegov rukovalac, i to da bi objavio naše video-snimke na naše naloge.</p>
 <p>Kontakt: <a href="mailto:carstvobajki.sr@gmail.com">carstvobajki.sr@gmail.com</a></p>
 
 <h2 id="obuhvat">2. Na šta se ova politika odnosi</h2>
-<p>Na ovaj veb-sajt, na AI Fairy Tale Studio i na njegovu vezu sa platformama Meta (Facebook, Instagram) i Google
-(YouTube) preko njihovih zvaničnih API-ja. Gledanje naših video-snimaka na YouTube-u, Facebook-u ili
-Instagramu uređuju politike privatnosti tih platformi.</p>
+<p>Na ovaj veb-sajt, na AI Fairy Tale Studio i na njegovu vezu sa platformama Meta (Facebook, Instagram), Google
+(YouTube) i TikTok preko njihovih zvaničnih API-ja. Gledanje naših video-snimaka na YouTube-u, Facebook-u,
+Instagramu ili TikToku uređuju politike privatnosti tih platformi.</p>
 
 <h2 id="meta">3. Podaci koje dobijamo od kompanije Meta (Facebook i Instagram)</h2>
 <p>Kada rukovalac poveže svoj Facebook nalog, AI Fairy Tale Studio preko Meta Graph API-ja dobija:</p>
@@ -99,23 +99,41 @@ Kada rukovalac poveže svoj Google nalog, alat dobija:</p>
 <a href="https://policies.google.com/privacy">Google politiku privatnosti</a> i
 <a href="https://www.youtube.com/t/terms">YouTube uslove korišćenja</a>.</p>
 
-<h2 id="izrada">5. Usluge za izradu sadržaja</h2>
+<h2 id="tiktok">5. Podaci koje razmenjujemo sa TikTokom</h2>
+<p>AI Fairy Tale Studio koristi TikTok Login Kit i TikTok Content Posting API. Veza trenutno radi u razvojnom
+okruženju TikTok Sandbox i koristi se samo sa našim nalogom @carstvobajki. Kada rukovalac poveže taj nalog,
+AI Fairy Tale Studio dobija:</p>
+<ul>
+  <li>pristupni i trajni token za taj nalog, sa vremenima isteka, i spisak odobrenih dozvola;</li>
+  <li>osnovne podatke profila: TikTok open ID naloga, prikazano ime i adresu profilne slike, da bi rukovalac
+  mogao da potvrdi da je povezan pravi nalog;</li>
+  <li>status obrade svakog snimka koji otpremimo (ID otpremanja, status i, ako ga TikTok navede, razlog
+  neuspeha).</li>
+</ul>
+<p>Tražene dozvole: <code>user.info.basic</code>, <code>video.upload</code>.</p>
+<p>AI Fairy Tale Studio TikToku šalje samo video-snimak koji je rukovalac odobrio, i to kao nacrt koji stiže u obaveštenja
+našeg TikTok naloga. Ne šalje opis i ništa ne objavljuje: rukovalac nacrt dovršava, označava i objavljuje u
+aplikaciji TikTok. AI Fairy Tale Studio ne čita snimke, komentare, poruke, pratioce ni statistiku i ne dobija podatke
+ni o jednom drugom korisniku TikToka. Pogledajte <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en">TikTok politiku privatnosti</a>.</p>
+
+<h2 id="izrada">6. Usluge za izradu sadržaja</h2>
 <p>Naše priče, opisi za ilustracije i tekstovi za naraciju obrađuju se alatima veštačke inteligencije
 kompanija OpenAI i ElevenLabs. Ti tekstovi su naš autorski sadržaj i ne sadrže lične podatke.</p>
 
-<h2 id="deca">6. Deca i gledaoci</h2>
+<h2 id="deca">7. Deca i gledaoci</h2>
 <p>Naš sadržaj je namenjen deci, a naši YouTube snimci su označeni kao sadržaj za decu. Ni AI Fairy Tale Studio ni
 ovaj veb-sajt ne prikupljaju lične podatke dece niti bilo kog drugog gledaoca. Preglede, oznake „sviđa mi
-se“ i komentare na platformama obrađuju YouTube i Meta po svojim pravilima; mi vidimo samo zbirnu statistiku
+se“ i komentare na platformama obrađuju YouTube, Meta i TikTok po svojim pravilima; mi vidimo samo zbirnu statistiku
 opisanu iznad.</p>
 
-<h2 id="sajt">7. Ovaj veb-sajt</h2>
+<h2 id="sajt">8. Ovaj veb-sajt</h2>
 <p>Ovaj veb-sajt čine statične stranice. Ne koristi kolačiće, analitiku, formulare ni skripte trećih
-strana. Smešten je na servisu GitHub Pages; GitHub može obrađivati tehničke podatke, kao što su IP adrese, u
+strana. Jedina skripta nalazi se na stranici za povratak sa TikTok prijave: ona rezultat prijave odmah
+prosleđuje alatu AI Fairy Tale Studio na računaru rukovaoca i ništa ne čuva. Smešten je na servisu GitHub Pages; GitHub može obrađivati tehničke podatke, kao što su IP adrese, u
 svojim serverskim zapisima (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub izjava o privatnosti</a>).</p>
 
-<h2 id="cuvanje">8. Čuvanje i deljenje podataka</h2>
-<p>Podaci dobijeni od kompanija Meta i Google čuvaju se na računaru rukovaoca, u lokalnim datotekama koje
+<h2 id="cuvanje">9. Čuvanje i deljenje podataka</h2>
+<p>Podaci dobijeni od kompanija Meta, Google i TikTok čuvaju se na računaru rukovaoca, u lokalnim datotekama koje
 može da čita samo korisnički nalog rukovaoca. Ne otpremaju se u skladište u oblaku. Pristupni tokeni se
 nikada ne dele niti objavljuju.</p>
 <p>Naša privatna projektna evidencija (privatni repozitorijum koda) sadrži identifikatore naših naloga,
@@ -123,31 +141,36 @@ rezultate naših objava, zbirnu statistiku kanala i preseke istraživanja, ali n
 <p>Podatke ne prodajemo, ne koristimo ih za oglašavanje i ne delimo ih ni sa kim. Podaci se šalju samo
 platformi kojoj pripadaju, na primer video-snimak i njegov opis našoj Facebook stranici.</p>
 
-<h2 id="rokovi">9. Rokovi čuvanja</h2>
+<h2 id="rokovi">10. Rokovi čuvanja</h2>
 <ul>
   <li>Meta tokeni: dok se veza ne ukloni ili token ne istekne (dugotrajni korisnički tokeni kompanije Meta
   traju oko 60 dana).</li>
   <li>Google tokeni: dok se pristup ne opozove.</li>
+  <li>TikTok tokeni i ID, prikazano ime i adresa slike povezanog naloga: dok rukovalac ne prekine vezu sa
+  TikTokom u alatu AI Fairy Tale Studio (time se pristup opoziva, a tokeni brišu) ili dok trajni token ne istekne.
+  Zapisi o statusu otpremanja ostaju u lokalnim datotekama rukovaoca.</li>
   <li>Radna kopija podataka o drugim javnim YouTube kanalima: 30 dana.</li>
-  <li>Posle zahteva za brisanje, svi sačuvani Meta podaci brišu se u roku od 30 dana
+  <li>Posle zahteva za brisanje, svi sačuvani Meta i TikTok podaci brišu se u roku od 30 dana
   (<a href="../brisanje-podataka/">uputstvo za brisanje podataka</a>).</li>
 </ul>
 
-<h2 id="prava">10. Pravni osnov i vaša prava</h2>
+<h2 id="prava">11. Pravni osnov i vaša prava</h2>
 <p>Podaci se odnose na naloge samog rukovaoca. Obrađuju se na osnovu saglasnosti date pri povezivanju naloga
 i našeg legitimnog interesa da vodimo kanal. Pristup, ispravku ili brisanje podataka, kao i opoziv
 saglasnosti, možete zatražiti na <a href="mailto:carstvobajki.sr@gmail.com">carstvobajki.sr@gmail.com</a>. Možete podneti i pritužbu nadležnom organu za zaštitu
 podataka o ličnosti.</p>
 
-<h2 id="opoziv">11. Uklanjanje pristupa</h2>
+<h2 id="opoziv">12. Uklanjanje pristupa</h2>
 <ul>
   <li>Facebook i Instagram: uklonite AI Fairy Tale Studio u podešavanjima Facebook-a (Poslovne integracije ili
   Aplikacije i veb-sajtovi). Pogledajte <a href="../brisanje-podataka/">uputstvo za brisanje podataka</a>.</li>
   <li>Google i YouTube: uklonite pristup na <a href="https://myaccount.google.com/permissions">stranici dozvola Google naloga</a>.</li>
+  <li>TikTok: u aplikaciji TikTok otvorite <em>Podešavanja i privatnost → Bezbednost i dozvole → Dozvole za
+  aplikacije i usluge</em>, izaberite AI Fairy Tale Studio i uklonite ga.</li>
 </ul>
 <p>Obradu podataka u kompaniji Meta opisuje <a href="https://www.facebook.com/privacy/policy/">Meta politika privatnosti</a>.</p>
 
-<h2 id="izmene">12. Izmene</h2>
+<h2 id="izmene">13. Izmene</h2>
 <p>Svaku izmenu objavićemo na ovoj stranici i ažurirati datum primene.</p>
 </main>
 <footer><div class="wrap">

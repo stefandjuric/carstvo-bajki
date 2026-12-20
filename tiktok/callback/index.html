@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aPefN5SUugSzLsZFrz4arZuroAaOVnBwYFdsRZaigvc='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>TikTok prijava · Carstvo Bajki · AI Fairy Tale Studio</title>
+</head>
+<body style="font-family:sans-serif;padding:24px;max-width:640px">
+<h1>AI Fairy Tale Studio</h1>
+<p id="m">Vraćamo vas u AI Fairy Tale Studio na računaru rukovaoca… / Returning you to AI Fairy Tale Studio on the operator’s computer…</p>
+<p>Ova stranica samo prosleđuje rezultat TikTok prijave alatu AI Fairy Tale Studio na adresi <code>http://localhost:3010/api/tiktok/oauth/callback</code> i ništa ne čuva.
+This page only forwards the TikTok sign-in result to AI Fairy Tale Studio at <code>http://localhost:3010/api/tiktok/oauth/callback</code> and stores nothing.</p>
+<p><a href="../../en/privacy-policy/#tiktok">Privacy Policy</a> · <a href="../../politika-privatnosti/#tiktok">Politika privatnosti</a></p>
+<script>(function(){var a=["code","scopes","state","error","error_description"],s=new URLSearchParams(location.search),o=new URLSearchParams();a.forEach(function(k){var v=s.get(k);if(v!==null)o.set(k,v)});if(!o.has("state")){document.getElementById("m").textContent="Nedostaju podaci prijave. / Sign-in data missing.";return}location.replace("http://localhost:3010/api/tiktok/oauth/callback"+"?"+o.toString())})();</script>
+</body>
+</html>
